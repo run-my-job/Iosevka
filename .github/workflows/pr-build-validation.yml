@@ -6,7 +6,7 @@ jobs:
   build:
     name: Build ${{ matrix.fontName }} font
     if: github.repository == 'be5invis/Iosevka'
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     strategy:
       matrix:

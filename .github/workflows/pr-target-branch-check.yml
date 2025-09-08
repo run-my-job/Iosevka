@@ -6,7 +6,7 @@ on:
 
 jobs:
   check-branch:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: Vankka/pr-target-branch-action@v2
         env:
@@ -15,5 +15,5 @@ jobs:
           target: "main prerelease"
           exclude: "dev prerelease"
           comment: |
-              Your PR was set to target `main` or `prerelease`.
-              PRs should be target `dev` instead.
+            Your PR was set to target `main` or `prerelease`.
+            PRs should be target `dev` instead.
